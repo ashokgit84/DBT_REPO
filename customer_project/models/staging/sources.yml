@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+
+    database: TRAINING
+    schema: TRAINING
+
+    tables:
+      - name: CUSTOMER_RAW
+        description: Customer raw source table

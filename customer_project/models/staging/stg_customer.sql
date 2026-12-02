@@ -1,0 +1,6 @@
+SELECT
+    CUSTOMER_ID,
+    FIRST_NAME,
+    LAST_NAME,
+    UPDATED_TS
+FROM {{ source('raw','CUSTOMER_RAW') }}

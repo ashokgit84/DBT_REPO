@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: customer_dim
+    description: Customer dimension table
+
+    columns:
+
+      - name: CUSTOMER_ID
+        description: Unique customer id
+
+        tests:
+          - not_null
+          - unique
+
+      - name: FULL_NAME
+        description: Customer full name
+
+      - name: UPDATED_TS
+        description: Source update timestamp

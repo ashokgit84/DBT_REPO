@@ -1,0 +1,10 @@
+customer_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH
+      database: TRAINING
+      schema: TRAINING
+      threads: 4
